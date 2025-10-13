@@ -56,9 +56,8 @@ fn array_valid(array: [i8; 7], ran: bool) -> bool {
     }
     true
 }
-/// Generates a array of 7 digits where the sum of the digits is divisible by 7.
+/// `gen_array` generates a array of 7 digits where the sum of the digits is divisible by 7 and the first `zeroed_digits_at_start` digits are zero.<br/>
 /// `version` must be 0.
-/// `zeroed_digits_at_start` controls how many digits are zeroed at the start of the array.
 pub fn gen_array(version: u128, zeroed_digits_at_start: usize) -> [i8; 7] {
     assert!(version == 0, "676147 version not supported");
     let mut array: [i8; 7] = [0, 0, 0, 0, 0, 0, 0];
