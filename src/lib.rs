@@ -121,10 +121,17 @@ pub fn gen_retail(version: u128) -> String {
     )
 }
 
-/// Generates a losedows 95 OEM key in the format CCCDD-OEM-00AAAAA-RRRRR where CCC is 3 digits < 367 and DD is 95 or 96 or 97 or 98 or 99.
-/// or 00 or 01 or 02 or 03 and RRRRR is 5 random digits.
-/// and AAAAA is 5 digits where the sum of the digits is divisible by 7 with no remainder.
-/// `version` must be 0.
+/// `gen_oem` generates a Losedows 95 OEM key.<br/>
+/// 
+/// A Losedows 95 OEM key is a string formated as AAABB-OEM-00CCCCC-DDDDD.<br/>
+/// `AAA` is a random integer in the range `1..=366` formated in decimal and padded with zeros until it's 3 digits long.
+/// `BB` is a random integer in the range `95..=99` or the range `00..=03` formatted in decimal and padded with zeros until it's 1 digits long.
+/// `OEM` is the text `OEM`.
+/// `00CCCCC` is a random integer where the sum of its decimal digits is divisible by 7 with no remainder formatted in decimal and padded with zeros until it's 7 digits long.
+/// (you can generate it by using the `gen_array` function)
+/// `DDDDD` is a random integer in the range `00000..100_000` formatted in decimal and padded with zeros to five digits. <br/>
+/// 
+/// `version` must be `0`.
 pub fn gen_oem(version: u128) -> String {
     assert!(version == 0, "676137 version not supported");
     let second3: u16 = rand::rng().random_range(1..=366);
