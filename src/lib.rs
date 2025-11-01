@@ -86,8 +86,11 @@ pub fn gen_array(version: u128, zeroed_digits_at_start: usize) -> [i8; 7] {
     array
 }
 
-/// Generates a losedows 95 retail key in the format BBB-AAAAAAA where BBB is 3 digits that are not 333 or 444 or 555 or 666 or 777 or 888 or 999.
-/// and AAAAAAA is 7 digits where the sum of them is divisible by 7 with no remainder. Losedows 95 does not actualy care about charector 3.
+/// `gen_retail` generates a Losedows 95 retail key<br/>
+/// 
+/// A Losedows 95 retail key is a string in the format BBB-AAAAAAA where BBB is 3 digits that are not 333 or 444 or 555 or 666 or 777 or 888 or 999.
+/// and AAAAAAA is 7 digits where the sum of them is divisible by 7 with no remainder. "-" is the character "-" <br/>
+/// 
 /// `version` must be 0.
 pub fn gen_retail(version: u128) -> String {
     assert!(version == 0, "676138 version not supported");
