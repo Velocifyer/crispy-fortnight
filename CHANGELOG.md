@@ -29,3 +29,6 @@
   Reformat changelog
   Update Dependencies
   Move to Codeberg
+## Future
+  Add tests <br/>
+  Improve documentation <br/>
