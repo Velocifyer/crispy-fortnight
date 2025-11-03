@@ -37,6 +37,3 @@ or `gen_array(0, zeroed_digits_at_start)` to generates a array of 7 digits where
   Issues may be submited on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs/issues). Merge requests may be submitted on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs/pulls).
 ## Codeberg and Github
   This project is maintained on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs). A mirror is available on [github](https://github.com/Velocifyer/lose95-keygen-rs) but it is not as updated as codeberg. A diffrent mirror is avalible on [sourcehut](https://sr.ht/~velocifyer/lose95-keygen-rs/).
-
-## Self Promotion
-  If you use cargo-crev, you should add `s67f2b5NTRWJYdgpElWYvNNIXZPLVFK0aTP3IcMo5ck` `https://ash.radicle.garden/zZbBDS6L52The3V6RBqfGtxgKkGa.git`
