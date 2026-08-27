@@ -10,9 +10,9 @@ checksum = "2fd1289c04a9ea8cb22300a459a72a385d7c73d3259e2ed7dcb2af674838cfa9"
 
 [[package]]
 name = "command-ifyer"
-version = "0.1.4"
+version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc4d4236b2444ec076cf1d8ed5c3b2790826c8f1bdd84b2ad3eceb830c48443e"
+checksum = "fe42380a0b9295aad47c427865d35aa98046f47fd8b520a38a43ad688da4f33e"
 
 [[package]]
 name = "eat"
